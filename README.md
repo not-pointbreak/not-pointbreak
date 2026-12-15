@@ -55,6 +55,13 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
+### 🔌 Embedded Systems & Hardware  
+![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![ARM Cortex-M](https://img.shields.io/badge/ARM_Cortex--M-0091BD?style=for-the-badge&logo=arm&logoColor=white)
+![NXP LPC1768](https://img.shields.io/badge/NXP_LPC1768-1E293B?style=for-the-badge)
+![Keil uVision](https://img.shields.io/badge/Keil_uVision-0F766E?style=for-the-badge)
+![UART / SPI / I2C](https://img.shields.io/badge/UART_%2F_SPI_%2F_I2C-334155?style=for-the-badge)
+
 ### 🛠 Version Control & Project Management  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) 
